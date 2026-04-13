@@ -1,0 +1,114 @@
+/* 1. SELETOR UNIVERSAL: Aplica-se a todos os elementos */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; /* Corrigido: Garante que padding não aumente o tamanho total do elemento */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+/* 2. ESTILO DO CORPO: Fundo escuro e centralização */
+body { 
+    background-color: #1a1a1a; 
+    color: white; 
+    display: flex; 
+    flex-direction: column; /* Adicionado para garantir que os elementos fiquem uns abaixo dos outros */
+    align-items: center;    /* Centraliza horizontalmente */
+    padding: 50px; 
+    min-height: 100vh;
+}
+
+.container { 
+    max-width: 600px; 
+    width: 100%; 
+    text-align: center; 
+}
+
+/* 3. DESTAQUE: Cor amarela estilo IMDb */
+h1 span { 
+    color: #f5c518; 
+} 
+
+.search-box { 
+    margin: 30px 0; 
+    display: flex; 
+    gap: 10px; 
+}
+
+input { 
+    flex: 1; 
+    padding: 12px; 
+    border-radius: 5px; 
+    border: none; 
+    font-size: 16px; 
+}
+
+button { 
+    padding: 12px 25px; 
+    background: #f5c518; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: 0.3s; 
+}
+
+button:hover { 
+    background: #e2b616; 
+}
+
+/* 4. CARTÃO DO FILME: Layout flexível para imagem e texto */
+.movie-card { 
+    background: #2a2a2a; 
+    padding: 20px; 
+    border-radius: 10px; 
+    display: flex; 
+    gap: 20px; 
+    text-align: left; 
+    animation: fadeIn 0.5s ease-in-out; 
+}
+
+.movie-card img { 
+    width: 150px; 
+    border-radius: 5px; 
+    object-fit: cover; /* Garante que a imagem não fique deformada */
+}
+
+.movie-info h2 { 
+    color: #f5c518; 
+    margin-bottom: 10px; 
+}
+
+.movie-info p { 
+    margin-bottom: 8px; 
+    font-size: 14px; 
+    color: #ccc; 
+}
+
+/* 5. AUXILIARES E ANIMAÇÃO */
+.hidden { 
+    display: none; 
+}
+
+.error { 
+    color: #ff6b6b; 
+    background: rgba(255, 107, 107, 0.1); 
+    padding: 10px; 
+    border-radius: 5px; 
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+/* 6. RESPONSIVIDADE: Ajuste para ecrãs pequenos */
+@media (max-width: 480px) {
+    .movie-card {
+        flex-direction: column; /* Imagem fica em cima do texto em telemóveis */
+        align-items: center;
+        text-align: center;
+    }
+    .search-box {
+        flex-direction: column;
+    }
+}

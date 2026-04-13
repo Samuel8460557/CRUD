@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBusca - API OMDb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cine<span>Busca</span></h1>
+            <p>Operação CRUD: READ (GET)</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="movieInput" placeholder="Digite o nome de um filme ou série...">
+            <button id="searchBtn">Buscar</button>
+        </div>
+
+        <div id="loading" class="hidden">Carregando...</div>
+
+        <main id="result" class="movie-card hidden">
+            </main>
+
+        <div id="error-message" class="error hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
